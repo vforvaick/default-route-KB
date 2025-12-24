@@ -1,0 +1,36 @@
+# Knowledge Base Configuration
+kb:
+  name: "NetEng KB"
+  version: "1.0.0"
+  
+# Search settings
+search:
+  fuzzy_threshold: 0.6
+  semantic_top_k: 5
+  hybrid_alpha: 0.5  # 0=pure lexical, 1=pure semantic
+  
+# Knowledge freshness
+freshness:
+  stale_after_days: 180  # Mark as potentially outdated
+  
+# Trusted domains for web search
+web_search:
+  enabled: true
+  trusted_domains:
+    - cisco.com
+    - juniper.net
+    - networklessons.com
+    - packetpushers.net
+    - reddit.com/r/networking
+    - reddit.com/r/ccna
+    - reddit.com/r/ccnp
+    - networkengineering.stackexchange.com
+    - blog.ipspace.net
+    - routerfreak.com
+
+# LLM settings
+llm:
+  provider: gemini
+  model: gemini-2.0-flash-exp
+  temperature: 0.3
+  max_tokens: 2048
