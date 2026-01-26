@@ -14,13 +14,16 @@ function App() {
 I'm your Network Engineering knowledge assistant. I can help you find:
 
 - **Cisco & Juniper commands** - Quick syntax lookup
+- **F5 BIG-IP & BIG-IQ** - Load balancing, iRules, management
+- **Infoblox DNS/DHCP** - WAPI commands, IPAM, troubleshooting
 - **Troubleshooting guides** - Step-by-step procedures  
 - **Best practices** - Network design patterns
 
 Try asking me something like:
 - "show ospf neighbor commands"
+- "F5 virtual server configuration"
+- "Infoblox create DNS record"
 - "how to troubleshoot BGP flapping"
-- "vlan configuration cisco"
 
 *Your knowledge base has been indexed and ready to search!*`,
             sources: [],
