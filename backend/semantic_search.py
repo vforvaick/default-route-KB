@@ -209,6 +209,12 @@ class HybridSearch:
                 result = bm25_dict[path].copy()
             elif path in semantic_dict:
                 result = semantic_dict[path].copy()
+                # Semantic results don't have content/snippet, fetch from DB
+                entry = await self.db.get_entry_by_path(path)
+                if entry:
+                    # Use content as snippet (truncated) if snippet not available
+                    result["snippet"] = entry["content"][:500] + "..."
+                    result["content"] = entry["content"]
             else:
                 continue
             
