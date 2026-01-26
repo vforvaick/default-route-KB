@@ -78,6 +78,7 @@ Your job is to help network engineers with Cisco, Juniper, F5, Infoblox and gene
         self.hybrid_search = hybrid_search
         self.llm = get_llm_client()
     
+    def _build_context(self, results: list[dict]) -> str:
         if not results:
             return "No relevant documents found in the knowledge base."
         
