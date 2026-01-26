@@ -25,6 +25,12 @@ All notable changes to NetEng KB will be documented here.
 - `kb/infoblox/dhcp-management.md`
 - `kb/infoblox/troubleshooting.md`
 
+### CLIProxy Integration
+- **LLM Provider:** Switched from Google Generative AI to CLIProxy (OpenAI compatible)
+- **Model:** `gemini-2.5-flash`
+- **Gateway:** Connected to `fight-dos` (161.118.210.22:8317)
+- **Files Modified:** `backend/llm.py`, `backend/requirements.txt`, `backend/.env`
+
 ---
 
 ## [2024-12-24] - Admin Dashboard + Docker (Week 11-12)
