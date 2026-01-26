@@ -78,7 +78,6 @@ Your job is to help network engineers with Cisco, Juniper, F5, Infoblox and gene
         self.hybrid_search = hybrid_search
         self.llm = get_llm_client()
     
-    def _build_context(self, results: list[dict]) -> str:
         if not results:
             return "No relevant documents found in the knowledge base."
         
@@ -88,7 +87,8 @@ Your job is to help network engineers with Cisco, Juniper, F5, Infoblox and gene
             context_parts.append(f"File: {r.get('file_path', 'unknown')}")
             content = r.get("snippet") or r.get("content", "")
             content = content.replace("<mark>", "**").replace("</mark>", "**")
-            context_parts.append(content[:1500])
+            # Increase context window for large files (Flash model has 1M context)
+            context_parts.append(content[:10000])
             context_parts.append("\n---\n")
         
         return "\n".join(context_parts)
