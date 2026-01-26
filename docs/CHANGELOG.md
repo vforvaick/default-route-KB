@@ -2,6 +2,31 @@
 
 All notable changes to NetEng KB will be documented here.
 
+## [2026-01-26] - F5 & Infoblox Knowledge Base
+
+### Added
+- **F5 BIG-IP Knowledge:**
+  - `bigip-commands.md` - TMSH, virtual servers, pools, monitors, SSL, HA
+  - `bigip-troubleshooting.md` - Diagnostics, debugging, performance
+  - `bigip-irules.md` - TCL scripting, traffic manipulation
+- **F5 BIG-IQ Knowledge:**
+  - `bigiq-management.md` - Device discovery, licensing, AS3/DO
+- **Infoblox Knowledge:**
+  - `dns-commands.md` - WAPI, zones, records, IPAM
+  - `dhcp-management.md` - Networks, ranges, leases, failover
+  - `troubleshooting.md` - DNS/DHCP/Grid diagnostics
+
+### Files Added
+- `kb/f5/bigip-commands.md`
+- `kb/f5/bigip-troubleshooting.md`
+- `kb/f5/bigip-irules.md`
+- `kb/f5/bigiq-management.md`
+- `kb/infoblox/dns-commands.md`
+- `kb/infoblox/dhcp-management.md`
+- `kb/infoblox/troubleshooting.md`
+
+---
+
 ## [2024-12-24] - Admin Dashboard + Docker (Week 11-12)
 
 ### Added
