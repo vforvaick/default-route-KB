@@ -31,6 +31,10 @@ All notable changes to NetEng KB will be documented here.
 - **Gateway:** Connected to `fight-dos` (161.118.210.22:8317)
 - **Files Modified:** `backend/llm.py`, `backend/requirements.txt`, `backend/.env`
 
+### Fixed
+- **RAG Context Truncation:** Increased LLM context window to 10k chars to support long documents (previously 1500 chars).
+- **Semantic Search:** Hydrated semantic-only search results with full DB content to prevent empty snippets.
+
 ---
 
 ## [2024-12-24] - Admin Dashboard + Docker (Week 11-12)
