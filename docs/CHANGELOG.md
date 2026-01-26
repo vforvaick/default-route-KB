@@ -28,6 +28,9 @@ docker-compose up --build
 # Access
 # Frontend: http://localhost:80
 # Backend:  http://localhost:8001
+
+# VPS Deployment (fight-cuatro)
+# Public URL: http://43.134.1.135
 ```
 
 ---
